@@ -39,6 +39,18 @@ LLM_Assignments/
 - Information extraction.
 - Integrating Python functions with LLM tool calling.
 
+## Day 3 – AI Agent with Tool Calling
+
+Built a Python-based AI agent using the Groq API.
+
+**Features:**
+
+- Calculator tool for mathematical operations.
+- Text analyzer tool for text analysis.
+- LLM decides whether to call a tool or respond directly.
+- Think → Act → Observe execution loop.
+- Maximum execution limit of 5 steps.
+
 ## Technologies Used
 
 - Python
